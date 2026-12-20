@@ -1,7 +1,7 @@
 namespace locale_icu;
 
 import std;
-import .internal.core;
+import .internal.locale_icu_core;
 
 struct IcuResult {
     ok:            bool = false,
@@ -26,6 +26,6 @@ fn localize(locale_id: i64, count: i64, has_zero: bool) -> IcuResult {
     if count == 0 && has_zero {
         return IcuResult { ok: true, rc: 0, category: 0, used_fallback: fb };
     }
-    let cat = core::icu_category(eff, count, false);
+    let cat = locale_icu_core::icu_category(eff, count, false);
     return IcuResult { ok: true, rc: 0, category: cat, used_fallback: fb };
 }
