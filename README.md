@@ -1,6 +1,6 @@
 # k-locale-icu
 
-K1306 · 国际化后端 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1306 · 国际化后端 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 ICU 多分支（zero/one/other）本地化选择后端，按区域复数规则和回退链确定性解析目标分支。
 
@@ -11,7 +11,7 @@ ICU 多分支（zero/one/other）本地化选择后端，按区域复数规则�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import locale_icu;`：
 
 ```sh
-k add kense-labs/k-locale-icu --version "^0.1.0"
+k add kense-labs/k-locale-icu --version "^0.1.1"
 k lock
 k audit
 ```
