@@ -1,0 +1,8 @@
+{
+  "scope": "ICU 多分支（zero/one/other）本地化选择后端，按区域复数规则和回退链确定性解析目标分支。",
+  "domain": "区域编号、数量值与复数分支共 48 组 ICU 选择验证。",
+  "mutant": [
+    "    if count == 0 && has_zero {",
+    "    if false {"
+  ]
+}
