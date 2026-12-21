@@ -10,14 +10,14 @@ struct IcuResult {
     used_fallback: bool = false,
 }
 
-fn icu_diagnostic(rc: i64) -> const u8[:] {
+inline fn icu_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative_count_or_invalid_locale"; }
     return "unknown_error";
 }
 
 // locale_id: 0=en, 1=zh, 2=ar, >2 falls back to en(0)
-fn localize(locale_id: i64, count: i64, has_zero: bool) -> IcuResult {
+inline fn localize(locale_id: i64, count: i64, has_zero: bool) -> IcuResult {
     if locale_id < 0 || count < 0 {
         return IcuResult { ok: false, rc: 1, .. };
     }
